@@ -37,7 +37,7 @@ x install packemon
 
 ## 流行度
 
-- **Star**: 317 · **Fork**: 7 · **开放 issue**: 107 · **贡献者**: 3
+- **Star**: 318 · **Fork**: 7 · **开放 issue**: 107 · **贡献者**: 3
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install packemon
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 1 | 2 | 0 | 3 | 0 | 5 |
-| 90d | 2026-09-20 | 7 | 15 | 5 | 10 | 2 | 31 |
-| last180d | 2026-06-22 | 9 | 29 | 5 | 10 | 3 | 54 |
-| 360d | 2025-12-24 | 17 | 60 | 5 | 12 | 5 | 90 |
-| last720d | 2024-12-29 | 73 | 149 | 6 | 37 | 13 | 472 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 1 | 2 | 0 | 3 | 0 | 1 |
+| 90d | 2026-09-21 | 7 | 15 | 5 | 10 | 2 | 21 |
+| last180d | 2026-06-23 | 9 | 29 | 5 | 10 | 3 | 53 |
+| 360d | 2025-12-25 | 17 | 60 | 5 | 12 | 5 | 88 |
+| last720d | 2024-12-30 | 73 | 149 | 6 | 36 | 13 | 472 |
 
 ## Release 资产
 
@@ -71,6 +71,10 @@ x install packemon
 | [packemon_Linux_arm64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_Linux_arm64.tar.gz) | 5.5 MiB | `native/linux/arm64` |
 | [packemon_Linux_x86_64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_Linux_x86_64.tar.gz) | 6.1 MiB | `native/linux/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/packemon) 上共有 **5** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
 ## 改进这些数据
 
 packemon 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `packemon` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -80,4 +84,4 @@ packemon 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:42:24Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:32:54Z._
