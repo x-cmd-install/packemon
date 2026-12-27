@@ -14,11 +14,11 @@ x install packemon
 
 ## Code insight
 
-Total: **15,064** lines of code across **135** files in the top 5 languages.
+Total: **15,251** lines of code across **136** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,654 | 1,332 | 2,536 | 127 |
+| Go | 14,841 | 1,299 | 2,559 | 128 |
 | C | 195 | 20 | 46 | 1 |
 | Sh | 118 | 17 | 30 | 2 |
 | Makefile | 57 | 6 | 16 | 4 |
@@ -31,8 +31,8 @@ Total: **15,064** lines of code across **135** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.8.34` (2026-10-25)
-- **Last commit**: 2026-11-01
+- **Latest**: `v1.8.35` (2026-12-26)
+- **Last commit**: 2026-12-26
 - **Assets in release**: 12
 
 ## Popularity
@@ -41,35 +41,35 @@ Total: **15,064** lines of code across **135** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 160 · **Open PRs**: 6 · **Closed issues**: 72 · **Open issues**: 35 · **Commits**: 805
+- **Releases**: 85 · **Merged PRs**: 162 · **Open PRs**: 5 · **Closed issues**: 72 · **Open issues**: 35 · **Commits**: 809
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 1 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 6 | 13 | 4 | 10 | 2 | 0 |
-| last180d | 2026-06-29 | 9 | 28 | 5 | 10 | 3 | 0 |
-| 360d | 2025-12-31 | 16 | 58 | 5 | 12 | 5 | 0 |
-| last720d | 2025-01-05 | 71 | 147 | 6 | 34 | 12 | 464 |
+| 30d | 2026-11-27 | 1 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-28 | 1 | 2 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-28 | 6 | 15 | 3 | 10 | 2 | 23 |
+| last180d | 2026-06-30 | 10 | 30 | 4 | 10 | 3 | 55 |
+| 360d | 2026-01-01 | 17 | 60 | 4 | 12 | 5 | 90 |
+| last720d | 2025-01-06 | 71 | 149 | 5 | 34 | 12 | 465 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [packemon-1.8.34-darwin.txt](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon-1.8.34-darwin.txt) | 191 B | `native/darwin/x64` |
-| [packemon_1.8.34-1_amd64.apk](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_1.8.34-1_amd64.apk) | 6.3 MiB | `other` |
-| [packemon_1.8.34-1_amd64.deb](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_1.8.34-1_amd64.deb) | 6.1 MiB | `runtime/deb/amd64` |
-| [packemon_1.8.34-1_amd64.rpm](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_1.8.34-1_amd64.rpm) | 6.2 MiB | `other` |
-| [packemon_1.8.34-1_arm64.apk](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_1.8.34-1_arm64.apk) | 5.7 MiB | `other` |
-| [packemon_1.8.34-1_arm64.deb](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_1.8.34-1_arm64.deb) | 5.5 MiB | `runtime/deb/arm64` |
-| [packemon_1.8.34-1_arm64.rpm](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_1.8.34-1_arm64.rpm) | 5.6 MiB | `other` |
-| [packemon_1.8.34_checksums.txt](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_1.8.34_checksums.txt) | 753 B | `other` |
-| [packemon_Darwin_arm64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_Darwin_arm64.tar.gz) | 5.5 MiB | `native/darwin/arm64` |
-| [packemon_Darwin_x86_64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_Darwin_x86_64.tar.gz) | 6.0 MiB | `native/darwin/x64` |
-| [packemon_Linux_arm64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_Linux_arm64.tar.gz) | 5.5 MiB | `native/linux/arm64` |
-| [packemon_Linux_x86_64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.34/packemon_Linux_x86_64.tar.gz) | 6.1 MiB | `native/linux/x64` |
+| [packemon-1.8.35-darwin.txt](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon-1.8.35-darwin.txt) | 191 B | `native/darwin/x64` |
+| [packemon_1.8.35-1_amd64.apk](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_1.8.35-1_amd64.apk) | 6.5 MiB | `other` |
+| [packemon_1.8.35-1_amd64.deb](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_1.8.35-1_amd64.deb) | 6.3 MiB | `runtime/deb/amd64` |
+| [packemon_1.8.35-1_amd64.rpm](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_1.8.35-1_amd64.rpm) | 6.5 MiB | `other` |
+| [packemon_1.8.35-1_arm64.apk](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_1.8.35-1_arm64.apk) | 5.9 MiB | `other` |
+| [packemon_1.8.35-1_arm64.deb](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_1.8.35-1_arm64.deb) | 5.7 MiB | `runtime/deb/arm64` |
+| [packemon_1.8.35-1_arm64.rpm](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_1.8.35-1_arm64.rpm) | 5.8 MiB | `other` |
+| [packemon_1.8.35_checksums.txt](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_1.8.35_checksums.txt) | 753 B | `other` |
+| [packemon_Darwin_arm64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_Darwin_arm64.tar.gz) | 5.7 MiB | `native/darwin/arm64` |
+| [packemon_Darwin_x86_64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_Darwin_x86_64.tar.gz) | 6.2 MiB | `native/darwin/x64` |
+| [packemon_Linux_arm64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_Linux_arm64.tar.gz) | 5.7 MiB | `native/linux/arm64` |
+| [packemon_Linux_x86_64.tar.gz](https://github.com/ddddddO/packemon/releases/download/v1.8.35/packemon_Linux_x86_64.tar.gz) | 6.3 MiB | `native/linux/x64` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for packemon lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:32:07Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:23:10Z._
