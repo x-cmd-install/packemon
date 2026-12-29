@@ -32,7 +32,7 @@ Total: **15,251** lines of code across **136** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.35` (2026-12-26)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 - **Assets in release**: 12
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **15,251** lines of code across **136** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 162 · **Open PRs**: 5 · **Closed issues**: 72 · **Open issues**: 35 · **Commits**: 814
+- **Releases**: 85 · **Merged PRs**: 165 · **Open PRs**: 2 · **Closed issues**: 72 · **Open issues**: 35 · **Commits**: 820
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 1 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-29 | 1 | 2 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-29 | 6 | 15 | 3 | 10 | 2 | 22 |
-| last180d | 2026-07-01 | 10 | 30 | 4 | 10 | 3 | 59 |
-| 360d | 2026-01-02 | 17 | 60 | 4 | 12 | 5 | 95 |
-| last720d | 2025-01-07 | 71 | 149 | 5 | 34 | 12 | 470 |
+| 30d | 2026-11-29 | 1 | 1 | 0 | 0 | 0 | 8 |
+| last60d | 2026-10-30 | 1 | 2 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-30 | 6 | 18 | 0 | 10 | 2 | 25 |
+| last180d | 2026-07-02 | 10 | 33 | 1 | 10 | 3 | 62 |
+| 360d | 2026-01-03 | 17 | 63 | 1 | 12 | 5 | 98 |
+| last720d | 2025-01-08 | 71 | 152 | 2 | 34 | 12 | 476 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for packemon lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:17:45Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:50:15Z._
