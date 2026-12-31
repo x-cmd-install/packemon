@@ -47,12 +47,12 @@ Total: **15,251** lines of code across **136** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 1 | 0 | 0 | 0 | 8 |
-| last60d | 2026-10-31 | 1 | 2 | 0 | 0 | 0 | 8 |
-| 90d | 2026-10-01 | 6 | 18 | 0 | 10 | 2 | 25 |
-| last180d | 2026-07-03 | 10 | 31 | 1 | 10 | 3 | 62 |
-| 360d | 2026-01-04 | 17 | 63 | 1 | 12 | 5 | 98 |
-| last720d | 2025-01-09 | 71 | 151 | 2 | 34 | 12 | 476 |
+| 30d | 2026-12-01 | 1 | 1 | 0 | 0 | 0 | 8 |
+| last60d | 2026-11-01 | 1 | 1 | 0 | 0 | 0 | 8 |
+| 90d | 2026-10-02 | 6 | 18 | 0 | 10 | 2 | 25 |
+| last180d | 2026-07-04 | 10 | 31 | 1 | 10 | 3 | 62 |
+| 360d | 2026-01-05 | 17 | 63 | 1 | 12 | 5 | 98 |
+| last720d | 2025-01-10 | 70 | 145 | 2 | 34 | 12 | 474 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for packemon lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:07:41Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:11:43Z._
